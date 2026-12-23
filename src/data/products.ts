@@ -13,13 +13,13 @@ export const products: Product[] = [
       {
         id: "eka-vco-100",
         volumeMl: 200,
-        priceInr: 300,
+        priceInr: 439,
         isIllustrativePrice: true,
       },
       {
         id: "eka-vco-250",
         volumeMl: 100,
-        priceInr: 150,
+        priceInr: 225,
         isIllustrativePrice: true,
       },
     ],
